@@ -1,0 +1,8 @@
+{
+  "name": "os",
+  "version": "1.0",
+  "disk_mb": 512,
+  "ram_mb": 128,
+  "disk_filename": "os.pydos",
+  "system_folder": "SYS_oke2356q1io6"
+}
